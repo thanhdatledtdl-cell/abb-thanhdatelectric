@@ -1,0 +1,16 @@
+Khoa,Gia_tri
+DOMAIN,abb.thanhdatelectric.com
+BRAND,ABB
+HOTLINE,0919931213
+HOTLINE_PHU,0986474671
+EMAIL_CHU,thanhdatledtdl@gmail.com
+SHEET_DB_NAME,WEB_ABB_THANHDATELECTRIC_DB
+SHEET_DB_ID,
+GITHUB_OWNER,thanhdatledtdl-cell
+GITHUB_REPO_NAME,abb-thanhdatelectric
+GITHUB_REPO,thanhdatledtdl-cell/abb-thanhdatelectric
+GITHUB_BRANCH,main
+GITHUB_PAGES_URL,https://thanhdatledtdl-cell.github.io/abb-thanhdatelectric/
+R2_BUCKET,tdl-images
+R2_PREFIX,kho-anh-tdl/abb-thanhdatelectric/
+R2_PUBLIC_BASE,
